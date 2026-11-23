@@ -1,0 +1,18 @@
+import numpy as np
+
+u = np.array([2, -5, -1])
+v = np.array([-7, -4, 6])
+
+# (1) dot product
+dot_product = np.dot(u, v)
+
+# (2) squared length
+squared_norm_u = np.dot(u, u)
+
+# (3) squared distance
+difference = u - v
+squared_distance = np.dot(difference, difference)
+
+print("u · v =", dot_product)
+print("||u||² =", squared_norm_u)
+print("||u-v||² =", squared_distance)
